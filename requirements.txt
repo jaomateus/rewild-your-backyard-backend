@@ -1,0 +1,13 @@
+django
+graphene-django
+psycopg2-binary
+django-cors-headers
+django-filter
+anthropic
+requests
+python-dotenv
+shapely
+pyproj
+astral
+rasterio
+numpy
